@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quantitative vs Qualitative LLM Eval Answer Guide</title>
+<meta name="description" content="How to answer interview questions on quantitative versus qualitative LLM evaluation, with limits, LLM-as-judge, and a sample answer.">
+<meta property="og:title" content="Quantitative vs Qualitative LLM Eval Answer Guide">
+<meta property="og:description" content="How to answer interview questions on quantitative versus qualitative LLM evaluation, with limits, LLM-as-judge, and a sample answer.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aie.valenx.org/guides/quantitative-vs-qualitative-llm-eval-answer-guide/">
+<meta property="og:image" content="https://aie.valenx.org/assets/playbook-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aie.valenx.org/guides/quantitative-vs-qualitative-llm-eval-answer-guide/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#15141F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../../assets/valenx.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Quantitative vs Qualitative LLM Eval Answer Guide", "description": "How to answer interview questions on quantitative versus qualitative LLM evaluation, with limits, LLM-as-judge, and a sample answer.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": "https://aie.valenx.org/guides/quantitative-vs-qualitative-llm-eval-answer-guide/", "inLanguage": "en", "author": {"@type": "Organization", "name": "Valenx Press"}, "publisher": {"@type": "Organization", "name": "Valenx Press"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which is better, quantitative or qualitative evaluation?", "acceptedAnswer": {"@type": "Answer", "text": "Neither is better on its own. Quantitative evaluation is faster and repeatable, while qualitative evaluation catches nuance. Most real systems need both."}}, {"@type": "Question", "name": "Can an LLM replace human reviewers?", "acceptedAnswer": {"@type": "Answer", "text": "It can reduce the amount of human review needed, but you should check its judgments against human ratings first and keep periodic human spot checks."}}, {"@type": "Question", "name": "What should I say if asked how I would evaluate a chatbot?", "acceptedAnswer": {"@type": "Answer", "text": "Describe a test set of realistic questions with automated checks for correctness and latency, plus a human review of a sample for tone, helpfulness, and safety. Then explain how you would track both over time."}}, {"@type": "Question", "name": "How big should an evaluation dataset be?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the task and how much variation you need to cover. Start with a small, carefully chosen set that includes edge cases, and grow it as you find new failures."}}]}</script>
+<style>
+.body table{width:100%;border-collapse:collapse;font-size:var(--fs-small);margin:var(--s2) 0 var(--s3);display:block;overflow-x:auto}
+.body th,.body td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.body h3{margin:var(--s4) 0 var(--s1)}
+.practice{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s3) var(--s4);margin:var(--s6) 0}
+.practice ul{margin:var(--s1) 0 0;padding-left:1.2em}.practice li{margin:6px 0}
+.note{font-size:var(--fs-small);color:var(--ink-2)}
+</style>
+<script src="/ga4.js" async></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Site"><a class="brand" href="../../"><span class="mark">VP</span>Valenx Press<span class="long">&nbsp;&middot; AI Engineer Interview Questions</span></a><div class="nav-group"><a href="../../questions/">Questions</a><a href="../../answer-check/">Self-check</a><a class="hide-sm" href="../../">All 100</a></div></nav>
+<header class="qhero" data-hero><div class="wrap">
+<div class="crumb label"><a href="../../">AI Engineer Interview Questions</a> / <a href="../">Prep guides</a></div>
+<h1>Quantitative vs Qualitative LLM Eval Answer Guide</h1>
+<p class="lead">How to answer interview questions on quantitative versus qualitative LLM evaluation, with limits, LLM-as-judge, and a sample answer.</p>
+<div class="acts"><a class="btn btn-primary" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=quantitative-vs-qualitative-llm-eval-answer-guide">Get the playbook <span class="dot" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost" href="../../answer-check/">Score my answer free</a></div>
+<p class="price-line"><span><span class="num">$19.99</span> list price, one-time payment, EPUB + HTML download. A discount code may apply at checkout. &middot; <a href="/#pricing">free vs paid</a></span></p>
+<p class="bf-bundle" style="margin-top:8px;font-size:14px;"><strong>Black Friday (through Nov 30):</strong> 30% off with code <code>BF30</code> - <a href="https://valenx.org/go/bf-pm?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=bf30_202611">PM/TPM/PGM Interview Structure Templates ($16.80, list $24)</a>. Also the <a href="https://valenx.org/go/bf-bundle?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=bf30_202611">3-Playbook Bundle ($20.30, list $29)</a>.</p><!--lm1125--><p class="lm-free" style="margin-top:6px;font-size:14px;"><strong>Free, $0:</strong> <a href="https://valenx.org/go/free-aie?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=leadmagnet_202611&amp;utm_content=guides_quantitative-vs-qualitative-llm-eval-answer-guide">AI Engineer Interview Cheat Sheet (12 questions, PDF)</a> or the <a href="https://valenx.org/go/free-aie30?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=leadmagnet_202611&amp;utm_content=guides_quantitative-vs-qualitative-llm-eval-answer-guide">Top 30 Questions guide (13-page PDF)</a>. Type $0 at checkout and it arrives by email.</p><!--vx1126--><form class="vx-box" method="post" action="https://valenx.org/bonus/subscribe" style="margin:10px 0 4px;padding:12px 14px;border:2px solid #f0c94d;border-radius:10px;background:#fffbea;font-size:14px;max-width:640px"><p style="margin:0 0 8px"><strong>Skip the checkout:</strong> get the AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF) right here. It downloads on the next page and we email you a backup link.</p><input type="hidden" name="magnet" value="aie-cheatsheet"><input type="hidden" name="utm_source" value="aie.valenx.org"><input type="hidden" name="utm_medium" value="site"><input type="hidden" name="utm_campaign" value="vxbox1126"><input type="hidden" name="utm_content" value="guides_quantitative-vs-qualitative-llm-eval-answer-guide"><input type="hidden" name="referer_host" value="aie.valenx.org"><div style="display:flex;flex-wrap:wrap;gap:8px"><label for="vx-email" style="position:absolute;left:-10000px">Email address</label><input id="vx-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com" style="flex:1 1 220px;min-width:0;padding:11px 10px;font-size:16px;border:1px solid #b9b2a0;border-radius:8px;background:#fff"><button type="submit" style="flex:0 0 auto;padding:11px 16px;font-size:16px;font-weight:700;border:0;border-radius:8px;background:#1f2328;color:#fff;cursor:pointer">Email me the PDF</button></div><div class="vx-fv" style="margin:8px 0 0"><!--p6_fv--><label style="display:block;font-size:13px;margin-bottom:3px">How did you find us? <span style="color:#555b62">(optional)</span><input type="text" name="found_via" maxlength="120" autocomplete="off" placeholder="e.g. ChatGPT, Google, Pinterest" style="display:block;width:100%;box-sizing:border-box;margin-top:3px;padding:9px 10px;font-size:15px;border:1px solid #c9c4b8;border-radius:8px;background:#fff"></label></div><div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div><p style="margin:6px 0 0;font-size:12px;color:#555b62">One email with the link and a confirm button. Nothing else unless you confirm. Unsubscribe anytime. <a href="https://valenx.org/bonus" style="color:#555b62">Details</a></p></form>
+</div></header>
+<main id="main" class="body"><div class="read">
+<p>Quantitative evaluation uses predefined metrics and datasets to measure specific aspects of LLM performance. Qualitative evaluation uses human review to judge nuanced qualities and user experience. A strong interview answer explains both and shows when to use each.</p>
+<h2>Quantitative LLM Evaluation Explained</h2>
+<p>Quantitative evaluation focuses on measurable outcomes using automated tools and structured data. It is good for tracking performance over time and comparing model versions at scale.</p>
+<ol>
+<li><strong>Define objective metrics.</strong> Examples include accuracy for classification, F1 for information extraction, ROUGE or BLEU for summarization and translation, and perplexity for language modeling. Also track latency and cost.</li>
+<li><strong>Prepare a representative dataset.</strong> Build a test set that reflects real use, with inputs and reference outputs. Cover a range of scenarios.</li>
+<li><strong>Run automated tests.</strong> Feed the prompts to the model, collect responses, and score them against the references. The process is repeatable.</li>
+<li><strong>Analyze the results.</strong> Look for improvements or regressions and check whether differences are meaningful.</li>
+<li><strong>Use it for large comparisons.</strong> It is well suited to comparing model versions, prompts, or settings.</li>
+</ol>
+<p>Limits: metrics such as BLEU and ROUGE measure word overlap, which can miss meaning, tone, and factual correctness.</p>
+<h2>Qualitative LLM Evaluation Explained</h2>
+<p>Qualitative evaluation uses human judgment to understand aspects of output that metrics miss, such as coherence, tone, and usefulness.</p>
+<ol>
+<li><strong>Define evaluation criteria.</strong> Write clear guidelines for reviewers: helpfulness, tone, factual correctness, safety, and logical flow. Include examples so reviewers score consistently.</li>
+<li><strong>Select diverse prompts.</strong> Include common queries, edge cases, ambiguous requests, and adversarial inputs.</li>
+<li><strong>Choose reviewers carefully.</strong> Use people who represent the target users or have subject expertise, and train them on the criteria.</li>
+<li><strong>Review in detail.</strong> Have reviewers rate outputs and explain their reasoning, noting specific errors.</li>
+<li><strong>Learn from the feedback.</strong> Use it to understand why outputs fail and to find new error categories that are hard to quantify.</li>
+</ol>
+<p>Limits: it is slower, costs more per example, and can vary between reviewers.</p>
+<h2>How the Two Fit Together</h2>
+<ol>
+<li><strong>Quantitative gives speed and scale.</strong> It tells you what changed.</li>
+<li><strong>Qualitative gives depth.</strong> It helps explain why something changed and catches issues metrics do not flag.</li>
+<li><strong>Together they give a fuller picture.</strong> Metrics confirm targets are met. Human review checks the experience and finds unexpected problems.</li>
+<li><strong>Use LLM-as-judge with care.</strong> Having a model grade outputs sits between the two. It scales like an automated metric but should be checked against human ratings before you trust it.</li>
+<li><strong>Match the method to the stage.</strong> Early on, use human review to learn what failures look like. Then turn the common failures into automated checks you can run on every change.</li>
+</ol>
+<h2>A short answer you can adapt</h2>
+<p>"I would use both. Quantitative metrics on a fixed test set let me compare versions quickly and catch regressions. Human review on a smaller, varied sample tells me about tone, correctness, and edge cases the metrics miss. If I use an LLM as a grader, I would validate it against human labels first. Over time I would convert the failures found in human review into automated tests."</p>
+<h2>Common mistakes</h2>
+<ul>
+<li>Relying only on one metric and treating it as the whole truth.</li>
+<li>Using overlap metrics for tasks where many different answers are acceptable.</li>
+<li>Running human review without written criteria, which makes scores inconsistent.</li>
+<li>Trusting an LLM judge without checking it against human ratings.</li>
+<li>Testing only on easy, typical prompts.</li>
+</ul>
+<h2>Practice with worked answers</h2>
+<p>For worked answers and a scoring guide for evaluation questions, the AI Engineer Interview Playbook ($19.99) and the answer rubric ($9) are sold on Gumroad.</p>
+
+<aside class="practice"><span class="label">Practice on this site, free</span>
+<ul><li><a href="../rag-interview-questions/">24 RAG interview questions and answers</a></li><li><a href="../../questions/what-is-rag/">What is RAG?</a></li><li><a href="../../questions/how-do-you-evaluate-a-rag-system/">How do you evaluate a RAG system?</a></li><li><a href="../../answer-check/">Answer self-check</a></li></ul></aside>
+<div class="cta"><span class="label">The 0 to 1 AI Engineer Interview Playbook</span>
+<b>Want the full method?</b>
+<p>The 0 to 1 AI Engineer Interview Playbook includes a RAG systems chapter and a system-design walkthrough. Instant download as EPUB and HTML, $19.99.</p>
+<a class="btn btn-primary" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=quantitative-vs-qualitative-llm-eval-answer-guide">Get the playbook <span class="dot" aria-hidden="true">&rarr;</span></a>
+<p class="free-alt">Not ready to buy? Use the free sample and practice links on this page.</p>
+</div>
+<h2>FAQ</h2>
+<h3>Which is better, quantitative or qualitative evaluation?</h3>
+<p>Neither is better on its own. Quantitative evaluation is faster and repeatable, while qualitative evaluation catches nuance. Most real systems need both.</p>
+<h3>Can an LLM replace human reviewers?</h3>
+<p>It can reduce the amount of human review needed, but you should check its judgments against human ratings first and keep periodic human spot checks.</p>
+<h3>What should I say if asked how I would evaluate a chatbot?</h3>
+<p>Describe a test set of realistic questions with automated checks for correctness and latency, plus a human review of a sample for tone, helpfulness, and safety. Then explain how you would track both over time.</p>
+<h3>How big should an evaluation dataset be?</h3>
+<p>It depends on the task and how much variation you need to cover. Start with a small, carefully chosen set that includes edge cases, and grow it as you find new failures.</p>
+<div class="cta"><span class="label">The 0 to 1 AI Engineer Interview Playbook</span>
+<p>The free question pages and tools on this site are enough to start. The 0 to 1 AI Engineer Interview Playbook, $19.99, is the full method as an EPUB plus HTML download, including a RAG systems chapter and a system-design walkthrough.</p>
+<a class="btn btn-primary" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=quantitative-vs-qualitative-llm-eval-answer-guide">Get the playbook <span class="dot" aria-hidden="true">&rarr;</span></a>
+</div>
+<p><a href="../">All prep guides</a> &middot; <a href="../../companies/">Company interview guides</a> &middot; <a href="../../questions/">Question deep dives</a></p>
+</div></main>
+<div class="sticky-cta" role="complementary" aria-label="Get the playbook" aria-hidden="true"><span class="t"><b><span class="full">The 0 to 1 AI Engineer Interview Playbook</span><span class="short">Get it</span></b><span class="long"> &middot; $19.99</span><span class="short"> &middot; $19.99</span></span><a class="btn" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=quantitative-vs-qualitative-llm-eval-answer-guide">Get it &rarr;</a></div>
+<footer class="site"><div class="wrap">&copy; 2026 Valenx Press &middot; Contact: <a href="mailto:hello@valenx.org">hello@valenx.org</a> &middot; <a href="../../">All 100 AI engineer interview questions</a> &middot; <a href="../../questions/">Question deep dives</a> &middot; Free tools: <a href="../../answer-check/">Answer self-check</a> &middot; <a href="../../study-plan/">Study plan</a> &middot; <a href="../../llm-cost-calculator/">LLM cost calculator</a> &middot; <a href="../../mock-interview/">Mock round</a> &middot; Guides: <a href="../../companies/">Company interview guides</a> &middot; <a href="../../guides/">Prep guides</a> &middot; Questions reflect common public interview patterns; no company affiliation. &middot; <a href="/about/">About</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></div></footer>
+<script>(function(){var b=document.querySelector(".sticky-cta"),h=document.querySelector("[data-hero]");if(b&&h){document.body.classList.add("has-sticky");var f=function(){var on=h.getBoundingClientRect().bottom<0;b.classList.toggle("show",on);b.setAttribute("aria-hidden",on?"false":"true");};addEventListener("scroll",f,{passive:true});f();}})();</script>
+<script>/* UTM passthrough: copy incoming utm_* onto Gumroad links; keep href defaults when a param is absent */(function(){function r(){var q=new URLSearchParams(location.search);var keys=["utm_source","utm_medium","utm_campaign","utm_content","utm_term"];var has=false;for(var i=0;i<keys.length;i++){if(q.get(keys[i]))has=true;}if(!has)return;var links=document.getElementsByTagName("a");for(var i=0;i<links.length;i++){var a=links[i];try{var u=new URL(a.href,location.href);var h=u.hostname.toLowerCase();if(h==="gumroad.com"||h.slice(-12)===".gumroad.com"||(h==="valenx.org"&&/^\/(kit|get\/|go\/)/.test(u.pathname))){for(var j=0;j<keys.length;j++){var v=q.get(keys[j]);if(v)u.searchParams.set(keys[j],v);}a.href=u.toString();}}catch(e){}}}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",r);}else{r();}})();</script>
+<script src="../../assets/aie-pv.js" defer></script>
+<script src="/assets/bf30-banner.js" defer></script>
+</body>
+</html>
