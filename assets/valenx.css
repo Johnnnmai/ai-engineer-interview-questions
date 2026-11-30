@@ -203,7 +203,7 @@ footer.site a{color:var(--ink-2)}
 .body a.btn-ghost{color:var(--ink);text-decoration:none}
 .spec li span:last-child{text-align:right}
 .nav .brand{white-space:nowrap}
-@media (max-width:560px){.nav-group a{padding:8px 10px}.qhero.idx h1{font-size:clamp(1.75rem,8vw,2.25rem)}.qhero h1{font-size:clamp(2rem,9vw,2.5rem)}.acts .btn{width:100%;justify-content:space-between}.acts .btn-ghost{justify-content:center}}
+@media (max-width:560px){.nav{flex-wrap:wrap}.nav .brand{gap:6px;padding-inline:8px}.nav-group{gap:2px}.nav-group a{padding:8px}.qhero.idx h1{font-size:clamp(1.75rem,8vw,2.25rem)}.qhero h1{font-size:clamp(2rem,9vw,2.5rem)}.acts .btn{width:100%;justify-content:space-between}.acts .btn-ghost{justify-content:center}}
 .qhero .wrap{max-width:816px}
 
 /* sticky bar on small screens: short title, button on one line */
