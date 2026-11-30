@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Engineer Coding Interview Prep Guide for LLM Apps</title>
+<meta name="description" content="A step-by-step guide to the Python, RAG, tool-calling, evaluation, and testing skills to practice for an LLM coding interview.">
+<meta property="og:title" content="AI Engineer Coding Interview Prep Guide for LLM Apps">
+<meta property="og:description" content="A step-by-step guide to the Python, RAG, tool-calling, evaluation, and testing skills to practice for an LLM coding interview.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aie.valenx.org/guides/ai-engineer-coding-interview-prep-guide-for-llm-apps/">
+<meta property="og:image" content="https://aie.valenx.org/assets/playbook-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aie.valenx.org/guides/ai-engineer-coding-interview-prep-guide-for-llm-apps/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#15141F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../../assets/valenx.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Engineer Coding Interview Prep Guide for LLM Apps", "description": "A step-by-step guide to the Python, RAG, tool-calling, evaluation, and testing skills to practice for an LLM coding interview.", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "mainEntityOfPage": "https://aie.valenx.org/guides/ai-engineer-coding-interview-prep-guide-for-llm-apps/", "inLanguage": "en", "author": {"@type": "Organization", "name": "Valenx Press"}, "publisher": {"@type": "Organization", "name": "Valenx Press"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I practice first for an LLM coding interview?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the basics you may be asked to write without a framework: an async API call with retries, a simple RAG pipeline, and a tool-calling loop."}}, {"@type": "Question", "name": "How do I test code that calls an LLM?", "acceptedAnswer": {"@type": "Answer", "text": "Mock the API responses, and assert on structure, JSON schema, and semantic similarity instead of exact strings."}}, {"@type": "Question", "name": "Do I need to know hybrid search?", "acceptedAnswer": {"@type": "Answer", "text": "It is a useful topic to prepare. Be able to explain how dense and sparse retrieval are combined and why a re-ranking step can help."}}]}</script>
+<style>
+.body table{width:100%;border-collapse:collapse;font-size:var(--fs-small);margin:var(--s2) 0 var(--s3);display:block;overflow-x:auto}
+.body th,.body td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.body h3{margin:var(--s4) 0 var(--s1)}
+.practice{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s3) var(--s4);margin:var(--s6) 0}
+.practice ul{margin:var(--s1) 0 0;padding-left:1.2em}.practice li{margin:6px 0}
+.note{font-size:var(--fs-small);color:var(--ink-2)}
+</style>
+<script src="/ga4.js" async></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Site"><a class="brand" href="../../"><span class="mark">VP</span>Valenx Press<span class="long">&nbsp;&middot; AI Engineer Interview Questions</span></a><div class="nav-group"><a href="../../questions/">Questions</a><a href="../../answer-check/">Self-check</a><a class="hide-sm" href="../../">All 100</a></div></nav>
+<header class="qhero" data-hero><div class="wrap">
+<div class="crumb label"><a href="../../">AI Engineer Interview Questions</a> / <a href="../">Prep guides</a></div>
+<h1>AI Engineer Coding Interview Prep Guide for LLM Apps</h1>
+<p class="lead">A step-by-step guide to the Python, RAG, tool-calling, evaluation, and testing skills to practice for an LLM coding interview.</p>
+<div class="acts"><a class="btn btn-primary" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=ai-engineer-coding-interview-prep-guide-for-llm-apps">Get the playbook <span class="dot" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost" href="../../answer-check/">Score my answer free</a></div>
+<p class="price-line"><span><span class="num">$19.99</span> list price, one-time payment, EPUB + HTML download. A discount code may apply at checkout. &middot; <a href="/#pricing">free vs paid</a></span></p>
+<p class="bf-bundle" style="margin-top:8px;font-size:14px;"><strong>Black Friday (through Nov 30):</strong> 30% off with code <code>BF30</code> - <a href="https://valenx.org/go/bf-pm?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=bf30_202611">PM/TPM/PGM Interview Structure Templates ($16.80, list $24)</a>. Also the <a href="https://valenx.org/go/bf-bundle?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=bf30_202611">3-Playbook Bundle ($20.30, list $29)</a>.</p><!--lm1125--><p class="lm-free" style="margin-top:6px;font-size:14px;"><strong>Free, $0:</strong> <a href="https://valenx.org/go/free-aie?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=leadmagnet_202611&amp;utm_content=guides_ai-engineer-coding-interview-prep-guide-for-llm-apps">AI Engineer Interview Cheat Sheet (12 questions, PDF)</a> or the <a href="https://valenx.org/go/free-aie30?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=leadmagnet_202611&amp;utm_content=guides_ai-engineer-coding-interview-prep-guide-for-llm-apps">Top 30 Questions guide (13-page PDF)</a>. Type $0 at checkout and it arrives by email.</p><!--vx1126--><form class="vx-box" method="post" action="https://valenx.org/bonus/subscribe" style="margin:10px 0 4px;padding:12px 14px;border:2px solid #f0c94d;border-radius:10px;background:#fffbea;font-size:14px;max-width:640px"><p style="margin:0 0 8px"><strong>Skip the checkout:</strong> get the AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF) right here. It downloads on the next page and we email you a backup link.</p><input type="hidden" name="magnet" value="aie-cheatsheet"><input type="hidden" name="utm_source" value="aie.valenx.org"><input type="hidden" name="utm_medium" value="site"><input type="hidden" name="utm_campaign" value="vxbox1126"><input type="hidden" name="utm_content" value="guides_ai-engineer-coding-interview-prep-guide-for-llm-apps"><input type="hidden" name="referer_host" value="aie.valenx.org"><div style="display:flex;flex-wrap:wrap;gap:8px"><label for="vx-email" style="position:absolute;left:-10000px">Email address</label><input id="vx-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com" style="flex:1 1 220px;min-width:0;padding:11px 10px;font-size:16px;border:1px solid #b9b2a0;border-radius:8px;background:#fff"><button type="submit" style="flex:0 0 auto;padding:11px 16px;font-size:16px;font-weight:700;border:0;border-radius:8px;background:#1f2328;color:#fff;cursor:pointer">Email me the PDF</button></div><div class="vx-fv" style="margin:8px 0 0"><!--p6_fv--><label style="display:block;font-size:13px;margin-bottom:3px">How did you find us? <span style="color:#555b62">(optional)</span><input type="text" name="found_via" maxlength="120" autocomplete="off" placeholder="e.g. ChatGPT, Google, Pinterest" style="display:block;width:100%;box-sizing:border-box;margin-top:3px;padding:9px 10px;font-size:15px;border:1px solid #c9c4b8;border-radius:8px;background:#fff"></label></div><div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div><p style="margin:6px 0 0;font-size:12px;color:#555b62">One email with the link and a confirm button. Nothing else unless you confirm. Unsubscribe anytime. <a href="https://valenx.org/bonus" style="color:#555b62">Details</a></p></form>
+</div></header>
+<main id="main" class="body"><div class="read">
+<p>To prepare for an AI engineer coding interview on LLM applications, practice core programming skills alongside common LLM architecture patterns. Be ready to show hands-on work with retrieval pipelines, prompt workflows, and evaluation, written in clean code.</p>
+<h2>Step 1: Practice core Python and async concepts</h2>
+<ol>
+<li>Write asynchronous Python to call model APIs efficiently. Use <code>asyncio</code> and <code>httpx</code> to manage concurrent requests without blocking.</li>
+<li>Handle API errors. Cover rate limits, network timeouts, and service outages with retries and exponential backoff.</li>
+<li>Validate inputs and outputs with strict schemas. Use <code>pydantic</code> models to parse requests and enforce types across your pipeline.</li>
+<li>Stream tokens from model endpoints. Use Python generator functions to handle partial responses as they arrive.</li>
+</ol>
+<h2>Step 2: Build and optimize RAG pipelines</h2>
+<ol>
+<li>Implement text chunking by hand and with libraries. Know when to use fixed-size chunking, sentence-based splitting, or recursive character splitting, depending on document structure.</li>
+<li>Generate and store vector embeddings. Write functions that batch text chunks, call an embedding API, and upload vectors to a vector database.</li>
+<li>Combine vector search with keyword search. Build hybrid retrieval that merges dense semantic search with sparse BM25 search, for example using Reciprocal Rank Fusion.</li>
+<li>Add a re-ranking step after initial retrieval. Pass retrieved chunks through a cross-encoder to score relevance before sending context to the language model.</li>
+</ol>
+<h2>Step 3: Implement LLM agents and tool calling</h2>
+<ol>
+<li>Write clean JSON schemas for function calling. Define parameter types, descriptions, and required fields so the model calls tools accurately.</li>
+<li>Build an execution loop. Parse tool call arguments from the model response, run the local Python function, and append the tool output to the message history.</li>
+<li>Manage conversation state across turns. Truncate or summarize message history as token counts approach the model's context limit.</li>
+<li>Handle failed tool calls. Tell the model about the error so it can self-correct and try an alternative.</li>
+</ol>
+<h2>Step 4: Set up evaluation and guardrails</h2>
+<ol>
+<li>Write programmatic checks on model output. Test for expected formats, valid JSON, and required keys before returning data to downstream services.</li>
+<li>Add input and output guardrails. Filter prompts for known injection patterns and scan outputs for sensitive data.</li>
+<li>Build evaluation workflows with the LLM-as-a-judge pattern. Write structured evaluation prompts that grade answers on context relevance, groundedness, and correctness.</li>
+<li>Track operational metrics next to quality. Measure end-to-end latency, time to first token, token consumption, and cost per request.</li>
+</ol>
+<h2>Step 5: Practice live refactoring and mocking</h2>
+<ol>
+<li>Unit test your LLM code with mocks. Mock external API responses so tests run fast and stay deterministic.</li>
+<li>Separate business logic from SDK calls. Split your code into modules for retrieval, orchestration, prompt management, and API integration.</li>
+<li>Handle non-deterministic outputs in tests. Check structure, JSON schemas, and semantic similarity instead of exact string matches.</li>
+<li>Refactor monolithic scripts into modular classes. In a live coding round, show how you organize code into reusable, maintainable components.</li>
+</ol>
+<h2>Common mistakes</h2>
+<ul>
+<li>Relying too much on high-level framework abstractions. You may be asked to implement a basic RAG or agent loop without external libraries.</li>
+<li>Ignoring API limits and cost. Loops that trigger rate limit errors or process large documents without estimating token costs cause problems.</li>
+<li>Not mocking model responses in tests. Live API calls in unit tests make them slow, unreliable, and costly.</li>
+<li>Treating non-deterministic output like ordinary return values. Exact string comparisons make tests brittle.</li>
+</ul>
+<h2>Practice resources</h2>
+<p>To practice with realistic problems, see the AI Engineer Interview Question Bank at https://aie.valenx.org/. It has AI engineer interview questions and worked answers covering RAG, LLM applications, evaluation, and system design, with free question pages. An interview playbook and a scoring rubric are available as separate one-time purchases; see the site for details.</p>
+
+<aside class="practice"><span class="label">Practice on this site, free</span>
+<ul><li><a href="../rag-interview-questions/">24 RAG interview questions and answers</a></li><li><a href="../../questions/what-is-rag/">What is RAG?</a></li><li><a href="../../questions/how-do-you-evaluate-a-rag-system/">How do you evaluate a RAG system?</a></li><li><a href="../../answer-check/">Answer self-check</a></li></ul></aside>
+<div class="cta"><span class="label">The 0 to 1 AI Engineer Interview Playbook</span>
+<b>Want the full method?</b>
+<p>The 0 to 1 AI Engineer Interview Playbook includes a RAG systems chapter and a system-design walkthrough. Instant download as EPUB and HTML, $19.99.</p>
+<a class="btn btn-primary" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=ai-engineer-coding-interview-prep-guide-for-llm-apps">Get the playbook <span class="dot" aria-hidden="true">&rarr;</span></a>
+<p class="free-alt">Not ready to buy? Use the free sample and practice links on this page.</p>
+</div>
+<h2>FAQ</h2>
+<h3>What should I practice first for an LLM coding interview?</h3>
+<p>Start with the basics you may be asked to write without a framework: an async API call with retries, a simple RAG pipeline, and a tool-calling loop.</p>
+<h3>How do I test code that calls an LLM?</h3>
+<p>Mock the API responses, and assert on structure, JSON schema, and semantic similarity instead of exact strings.</p>
+<h3>Do I need to know hybrid search?</h3>
+<p>It is a useful topic to prepare. Be able to explain how dense and sparse retrieval are combined and why a re-ranking step can help.</p>
+<div class="cta"><span class="label">The 0 to 1 AI Engineer Interview Playbook</span>
+<p>The free question pages and tools on this site are enough to start. The 0 to 1 AI Engineer Interview Playbook, $19.99, is the full method as an EPUB plus HTML download, including a RAG systems chapter and a system-design walkthrough.</p>
+<a class="btn btn-primary" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=ai-engineer-coding-interview-prep-guide-for-llm-apps">Get the playbook <span class="dot" aria-hidden="true">&rarr;</span></a>
+</div>
+<p><a href="../">All prep guides</a> &middot; <a href="../../companies/">Company interview guides</a> &middot; <a href="../../questions/">Question deep dives</a></p>
+</div></main>
+<div class="sticky-cta" role="complementary" aria-label="Get the playbook" aria-hidden="true"><span class="t"><b><span class="full">The 0 to 1 AI Engineer Interview Playbook</span><span class="short">Get it</span></b><span class="long"> &middot; $19.99</span><span class="short"> &middot; $19.99</span></span><a class="btn" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=ai-engineer-coding-interview-prep-guide-for-llm-apps">Get it &rarr;</a></div>
+<footer class="site"><div class="wrap">&copy; 2026 Valenx Press &middot; Contact: <a href="mailto:hello@valenx.org">hello@valenx.org</a> &middot; <a href="../../">All 100 AI engineer interview questions</a> &middot; <a href="../../questions/">Question deep dives</a> &middot; Free tools: <a href="../../answer-check/">Answer self-check</a> &middot; <a href="../../study-plan/">Study plan</a> &middot; <a href="../../llm-cost-calculator/">LLM cost calculator</a> &middot; <a href="../../mock-interview/">Mock round</a> &middot; Guides: <a href="../../companies/">Company interview guides</a> &middot; <a href="../../guides/">Prep guides</a> &middot; Questions reflect common public interview patterns; no company affiliation. &middot; <a href="/about/">About</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></div></footer>
+<script>(function(){var b=document.querySelector(".sticky-cta"),h=document.querySelector("[data-hero]");if(b&&h){document.body.classList.add("has-sticky");var f=function(){var on=h.getBoundingClientRect().bottom<0;b.classList.toggle("show",on);b.setAttribute("aria-hidden",on?"false":"true");};addEventListener("scroll",f,{passive:true});f();}})();</script>
+<script>/* UTM passthrough: copy incoming utm_* onto Gumroad links; keep href defaults when a param is absent */(function(){function r(){var q=new URLSearchParams(location.search);var keys=["utm_source","utm_medium","utm_campaign","utm_content","utm_term"];var has=false;for(var i=0;i<keys.length;i++){if(q.get(keys[i]))has=true;}if(!has)return;var links=document.getElementsByTagName("a");for(var i=0;i<links.length;i++){var a=links[i];try{var u=new URL(a.href,location.href);var h=u.hostname.toLowerCase();if(h==="gumroad.com"||h.slice(-12)===".gumroad.com"||(h==="valenx.org"&&/^\/(kit|get\/|go\/)/.test(u.pathname))){for(var j=0;j<keys.length;j++){var v=q.get(keys[j]);if(v)u.searchParams.set(keys[j],v);}a.href=u.toString();}}catch(e){}}}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",r);}else{r();}})();</script>
+<script src="../../assets/aie-pv.js" defer></script>
+<script src="/assets/bf30-banner.js" defer></script>
+</body>
+</html>
