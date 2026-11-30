@@ -4,7 +4,7 @@
   var END = Date.parse("2026-12-01T07:59:00Z");
   if (Date.now() >= END || document.getElementById("vx-bf30")) return;
   var page = (location.pathname || "/").replace(/[^a-z0-9/_-]/gi, "").slice(0, 60) || "home";
-  var href = "https://valenx.org/go/bf-bundle?utm_source=aie.valenx.org&utm_medium=site&utm_campaign=bf30_202611&utm_content=topbar" +
+  var href = "https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&utm_medium=site&utm_campaign=bf30_202611&utm_content=topbar" +
     encodeURIComponent(page.replace(/\//g, "_"));
   var bar = document.createElement("div");
   bar.id = "vx-bf30";
@@ -16,7 +16,7 @@
   t.textContent = "Black Friday: 30% off all interview playbooks with code BF30. Ends Mon Nov 30, 11:59 PM PT.";
   var a = document.createElement("a");
   a.href = href;
-  a.textContent = "Get the 3-playbook bundle for $20.30 \u2192";
+  a.textContent = "Get the AI Engineer Playbook \u2192";
   a.style.cssText = "background:#facc15;color:#111827;padding:6px 12px;border-radius:6px;text-decoration:none;white-space:nowrap";
   var x = document.createElement("button");
   x.type = "button";
