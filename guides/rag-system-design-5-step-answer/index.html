@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The RAG System Design Question in AI Engineer Interviews: A 5-Step Answer</title>
+<meta name="description" content="&quot;Design a question-answering system over our internal docs&quot; is a very common system design prompt for AI engineer roles. It&#x27;s really a RAG (retrieval-augmented generation) question: the model answers using documents you fetch at query time.">
+<meta name="publish-date" content="2026-12-01">
+<link rel="canonical" href="https://aie.valenx.org/guides/rag-system-design-5-step-answer/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The RAG System Design Question in AI Engineer Interviews: A 5-Step Answer">
+<meta property="og:description" content="&quot;Design a question-answering system over our internal docs&quot; is a very common system design prompt for AI engineer roles. It&#x27;s really a RAG (retrieval-augmented generation) question: the model answers using documents you fetch at query time.">
+<meta property="og:url" content="https://aie.valenx.org/guides/rag-system-design-5-step-answer/">
+<meta property="og:image" content="https://aie.valenx.org/assets/playbook-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#15141F">
+<link rel="stylesheet" href="../../assets/valenx.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The RAG System Design Question in AI Engineer Interviews: A 5-Step Answer", "description": "\"Design a question-answering system over our internal docs\" is a very common system design prompt for AI engineer roles. It's really a RAG (retrieval-augmented generation) question: the model answers using documents you fetch at query time.", "datePublished": "2026-12-01", "author": {"@type": "Organization", "name": "Valenx Press"}, "publisher": {"@type": "Organization", "name": "Valenx Press"}, "url": "https://aie.valenx.org/guides/rag-system-design-5-step-answer/", "mainEntityOfPage": "https://aie.valenx.org/guides/rag-system-design-5-step-answer/", "dateModified": "2026-12-01", "inLanguage": "en"}</script>
+<script src="/ga4.js" async></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Site"><a class="brand" href="../../"><span class="mark">VP</span>Valenx Press<span class="long">&nbsp;&middot; AI Engineer Interview Questions</span></a><div class="nav-group"><a href="../../questions/">Questions</a><a href="../../answer-check/">Self-check</a><a class="hide-sm" href="../../">All 100</a></div></nav>
+<header class="qhero" data-hero><div class="wrap">
+<div class="crumb label"><a href="../../">AI Engineer Interview Questions</a> / <a href="../">Prep guides</a></div>
+<h1>The RAG System Design Question in AI Engineer Interviews: A 5-Step Answer</h1>
+<p class="lead">&quot;Design a question-answering system over our internal docs&quot; is a very common system design prompt for AI engineer roles. It&#x27;s really a RAG (retrieval-augmented generation) question: the model answers using documents you fetch at query time.</p>
+<div class="acts"><a class="btn btn-primary" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=rag-system-design-5-step-answer">Get the playbook <span class="dot" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost" href="../../answer-check/">Score my answer free</a></div>
+<p class="price-line"><span><span class="num">$19.99</span> list price, one-time payment, EPUB + HTML download. &middot; <a href="/#pricing">free vs paid</a></span></p>
+<p class="byline" style="font-size:14px">By the AI Engineer Interview Questions team &middot; Updated 2026-12-01</p>
+</div></header>
+<main id="main" class="body"><div class="read">
+<p>Here's a 5-step way to answer it that keeps you out of the two traps: jumping straight to a vector database, or spending 20 minutes on model choice.</p>
+<h2>1. Pin down the requirements (3 minutes)</h2>
+<p>Ask before you draw:</p>
+<ul>
+<li>How many documents, and how often do they change?</li>
+<li>Who asks the questions, and how fast does an answer need to come back?</li>
+<li>What does a wrong answer cost? (An internal FAQ bot and a medical assistant need very different guardrails.)</li>
+<li>Do users need citations?</li>
+</ul>
+<h2>2. Ingestion and chunking</h2>
+<p>Explain how documents become searchable:</p>
+<ul>
+<li>parse (PDF, HTML, tickets), strip boilerplate</li>
+<li>chunk by structure (headings, sections), not a fixed character count, with a small overlap</li>
+<li>store metadata: source, date, access permissions</li>
+</ul>
+<p>Mention permissions early. "Users must only retrieve what they can already see" is the kind of detail that scores well.</p>
+<h2>3. Retrieval</h2>
+<ul>
+<li>embed chunks and queries with the same embedding model</li>
+<li>combine vector search with keyword search (hybrid) for names, IDs and exact terms</li>
+<li>re-rank the top results before sending them to the model</li>
+</ul>
+<p>Say why: pure vector search misses exact matches, and re-ranking is cheaper than stuffing more context into the prompt.</p>
+<h2>4. Generation and grounding</h2>
+<ul>
+<li>a prompt that tells the model to answer only from the retrieved context and say "I don't know" otherwise</li>
+<li>citations back to the chunk sources</li>
+<li>a token budget so long documents don't crowd out the question</li>
+</ul>
+<h2>5. Evaluation and monitoring</h2>
+<p>This is where strong candidates pull ahead:</p>
+<ul>
+<li>an offline test set of real questions with known good answers</li>
+<li>retrieval metrics (did the right chunk appear in the top results?) separate from answer quality</li>
+<li>online signals: thumbs up/down, "no answer" rate, latency, cost per query</li>
+<li>a plan for stale documents and re-indexing</li>
+</ul>
+<h2>The one-line summary to end on</h2>
+<blockquote>
+<p>"Requirements, ingest, retrieve, ground, evaluate, and I'd measure retrieval and answer quality separately so we know which half to fix."</p>
+</blockquote>
+<h2>Go deeper</h2>
+<p>The 0→1 AI Engineer Interview Playbook has a full RAG chapter built around its own SPARK framework, plus chapters on LLM agents, evaluation, production monitoring, and coding rounds: <a href="https://valenx.org/go/aie-playbook?utm_source=devto&amp;utm_medium=article&amp;utm_campaign=paid100&amp;utm_content=aie_rag_03" rel="noopener">The 0→1 AI Engineer Interview Playbook</a>.</p>
+<p><a href="https://aie.valenx.org/guides/">All prep guides</a> &middot; <a href="https://aie.valenx.org/topics/">Interview topics</a> &middot; <a href="https://aie.valenx.org/questions/">Question deep dives</a></p>
+</div></main>
+<div class="sticky-cta" role="complementary" aria-label="Get the playbook" aria-hidden="true"><span class="t"><b><span class="full">The 0 to 1 AI Engineer Interview Playbook</span><span class="short">Get it</span></b><span class="long"> &middot; $19.99</span><span class="short"> &middot; $19.99</span></span><a class="btn" href="https://valenx.org/go/aie-playbook?utm_source=aie.valenx.org&amp;utm_medium=seo&amp;utm_campaign=rag-system-design-5-step-answer">Get it &rarr;</a></div>
+<footer class="site"><div class="wrap">
+  <p>&copy; 2026 Valenx Press. <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a></p>
+</div></footer>
+<script>(function(){var b=document.querySelector(".sticky-cta"),h=document.querySelector("[data-hero]");if(b&&h){document.body.classList.add("has-sticky");var f=function(){var on=h.getBoundingClientRect().bottom<0;b.classList.toggle("show",on);b.setAttribute("aria-hidden",on?"false":"true");};addEventListener("scroll",f,{passive:true});f();}})();</script>
+</body>
+</html>
