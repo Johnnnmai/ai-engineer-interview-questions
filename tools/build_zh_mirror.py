@@ -64,10 +64,7 @@ def secondary(content):
 
 
 BF_HTML = (
-    '<p class="bf-bundle" style="margin-top:8px;font-size:14px;">'
-    '<strong>Black Friday (through Nov 30):</strong> 30% off with code <code>BF30</code> - '
-    '<a href="https://valenx.org/go/bf-pm?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=bf30_202611">PM/TPM/PGM Interview Structure Templates ($16.80, list $24)</a>. '
-    'Also the <a href="https://valenx.org/go/bf-bundle?utm_source=aie.valenx.org&amp;utm_medium=site&amp;utm_campaign=bf30_202611">3-Playbook Bundle ($20.30, list $29)</a>.</p>'
+    ''
 )
 
 
