@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STAR Method Answer Builder - Free Interview Answer Bank</title>
+<meta name="description" content="Free STAR method answer builder: write Situation, Task, Action, Result, see speaking time live, tag by competency, and export your whole answer bank as a printable PDF study sheet.">
+<link rel="canonical" href="https://aie.valenx.org/star-method-answer-builder/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aie.valenx.org/star-method-answer-builder/">
+<meta property="og:title" content="STAR Method Answer Builder - Free Interview Answer Bank">
+<meta property="og:description" content="Free STAR method answer builder: write Situation, Task, Action, Result, see speaking time live, tag by competency, and export your whole answer bank as a printable PDF study sheet.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","url":"https://aie.valenx.org/star-method-answer-builder/","name":"STAR Method Answer Builder","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","description":"Build behavioral interview answers with the STAR method, track speaking time, tag by competency and export a printable answer bank. Runs entirely in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Valenx"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What does STAR stand for in an interview answer?","acceptedAnswer":{"@type":"Answer","text":"STAR stands for Situation, Task, Action and Result. You set the scene, explain your responsibility, describe what you personally did, and finish with the measurable outcome."}},
+{"@type":"Question","name":"How long should a STAR answer be?","acceptedAnswer":{"@type":"Answer","text":"Aim for 60 to 120 seconds spoken. At a typical 130 words per minute, that is roughly 130 to 260 words. The builder shows the estimate per section and for the whole answer."}},
+{"@type":"Question","name":"Is my data sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Everything you type is stored only in your browser's localStorage on this device. Nothing is uploaded, and clearing site data removes your bank."}},
+{"@type":"Question","name":"How many STAR stories should I prepare?","acceptedAnswer":{"@type":"Answer","text":"Most candidates cover the common competencies with five to eight strong stories, then reuse them with a different emphasis. Tagging each one helps you spot gaps."}},
+{"@type":"Question","name":"Can I print or share my answers?","acceptedAnswer":{"@type":"Answer","text":"Yes. Export the whole bank as a PDF study sheet grouped by competency, download a single answer as a PNG card, or copy formatted text to paste into your prep notes."}}
+]}
+</script>
+<script src="/ga4.js" async></script>
+</head>
+<body>
+<a class="skip" href="#builder">Skip to the builder</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <span class="mark" aria-hidden="true">S<i>T</i>A<i>R</i></span>
+    <span class="brandline">by <strong>Valenx</strong> &middot; free interview tools</span>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1>STAR Method Answer Builder</h1>
+    <p class="lede">Write each answer in four boxes, hear how long it really takes to say, then keep every story in a bank you can print before the interview.</p>
+  </section>
+
+  <section id="builder" class="wrap builder" aria-label="STAR answer builder">
+    <div class="col-form">
+      <form id="starForm" autocomplete="off" novalidate>
+        <div class="card-field s">
+          <div class="field-head">
+            <label for="f-situation"><span class="letter">S</span> Situation</label>
+            <span class="meter" id="m-situation" aria-live="off">0 words &middot; 0:00</span>
+          </div>
+          <textarea id="f-situation" data-key="situation" rows="3" placeholder="Set the scene in 1-2 sentences. Where were you, what was happening, and why did it matter? (e.g. team, company, deadline, problem)"></textarea>
+        </div>
+        <div class="card-field t">
+          <div class="field-head">
+            <label for="f-task"><span class="letter">T</span> Task</label>
+            <span class="meter" id="m-task">0 words &middot; 0:00</span>
+          </div>
+          <textarea id="f-task" data-key="task" rows="3" placeholder="What were YOU responsible for? State the goal or challenge you owned, not the whole team's."></textarea>
+        </div>
+        <div class="card-field a">
+          <div class="field-head">
+            <label for="f-action"><span class="letter">A</span> Action</label>
+            <span class="meter" id="m-action">0 words &middot; 0:00</span>
+          </div>
+          <textarea id="f-action" data-key="action" rows="5" placeholder="The core of the answer. Walk through the specific steps you took, using &quot;I&quot;. Include decisions, tradeoffs and how you worked with others."></textarea>
+        </div>
+        <div class="card-field r">
+          <div class="field-head">
+            <label for="f-result"><span class="letter">R</span> Result</label>
+            <span class="meter" id="m-result">0 words &middot; 0:00</span>
+          </div>
+          <textarea id="f-result" data-key="result" rows="3" placeholder="What changed because of what you did? Use numbers if you can (time saved, % growth, errors cut) and say what you learned."></textarea>
+        </div>
+
+        <fieldset class="tags">
+          <legend>Competency tag</legend>
+          <div class="chips" id="tagChips" role="radiogroup" aria-label="Competency tag"></div>
+        </fieldset>
+
+        <div class="title-row">
+          <label for="f-title">Short title <span class="opt">(optional)</span></label>
+          <input id="f-title" type="text" maxlength="60" placeholder="e.g. Rescued the Q3 launch">
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn primary" id="btnSave">Save to Bank</button>
+          <button type="button" class="btn" id="btnClear">Clear form</button>
+          <button type="button" class="btn ghost" id="btnCancelEdit" hidden>Cancel edit</button>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <aside class="col-preview" aria-label="Live preview">
+      <div class="paper">
+        <div class="paper-head">
+          <h2>Spoken answer preview</h2>
+          <span class="badge" id="totalBadge">0 words &middot; 0:00</span>
+        </div>
+        <p class="verdict" id="verdict" data-level="empty">Start writing to see your speaking time.</p>
+        <div class="gauge" aria-hidden="true"><div class="zone"></div><div class="fill" id="gaugeFill"></div></div>
+        <div class="gauge-scale" aria-hidden="true"><span>0</span><span>60s</span><span>120s</span><span>150s+</span></div>
+        <p class="preview" id="preview" aria-live="polite"><span class="ghost-text">Your four boxes will combine here into one natural paragraph you can read aloud.</span></p>
+        <div class="share-row">
+          <button type="button" class="btn small" id="btnCopy">Copy text</button>
+          <button type="button" class="btn small" id="btnPng">Download card (PNG)</button>
+        </div>
+      </div>
+
+      <div class="practice">
+        <h2>Practice out loud</h2>
+        <div class="seg" role="radiogroup" aria-label="Countdown length" id="durSeg">
+          <button type="button" role="radio" aria-checked="false" data-sec="60">60s</button>
+          <button type="button" role="radio" aria-checked="true" data-sec="90">90s</button>
+          <button type="button" role="radio" aria-checked="false" data-sec="120">120s</button>
+        </div>
+        <div class="clock" id="clock" aria-live="off">1:30</div>
+        <div class="bar" aria-hidden="true"><div id="clockBar"></div></div>
+        <button type="button" class="btn primary wide" id="btnPractice">Practice</button>
+        <p class="hint" id="practiceHint">Press Practice, then read your answer aloud before the clock runs out.</p>
+      </div>
+    </aside>
+  </section>
+
+  <section class="wrap cta-slot" id="ctaBlock" hidden>
+    <div class="cta">
+      <p class="cta-kicker">Nice. That answer is banked.</p>
+      <p class="cta-body">A strong story is one piece. Pair your bank with a full plan for the screen, the loop and the offer.</p>
+      <a class="cta-btn" id="ctaLink" href="https://valenx.org/go/pass-y?utm_source=star-method-answer-builder&amp;utm_medium=free-tool" rel="noopener">Build a full interview prep strategy with the Valenx Pass Pack</a>
+    </div>
+  </section>
+
+  <section id="bank" class="wrap bank" aria-label="Answer bank">
+    <div class="bank-head">
+      <div>
+        <h2>Your answer bank</h2>
+        <p class="sub" id="bankSummary">No answers saved yet.</p>
+      </div>
+      <div class="bank-tools">
+        <label class="sel">Sort
+          <select id="sortSel">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="longest">Longest first</option>
+            <option value="shortest">Shortest first</option>
+          </select>
+        </label>
+        <button type="button" class="btn primary" id="btnPdf">Export Bank as PDF</button>
+        <button type="button" class="btn" id="btnPrint">Print</button>
+      </div>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by competency"></div>
+    <ul class="bank-list" id="bankList"></ul>
+    <p class="empty" id="bankEmpty">Saved answers appear here. Write one above and press Save to Bank.</p>
+    <p class="privacy">Stored only in this browser (localStorage). Nothing is sent to a server.</p>
+  </section>
+
+  <section class="wrap howto">
+    <h2>How to write a STAR answer that lands</h2>
+    <p>Behavioral questions such as "Tell me about a time you disagreed with a teammate" are really asking for proof. The STAR method gives that proof a shape, so you sound organised instead of rambling. This STAR method answer builder keeps the four parts separate while you draft, then stitches them into the paragraph you would actually say.</p>
+    <h3>Spend your words where they count</h3>
+    <p>Keep the Situation and Task short, usually under a quarter of the answer combined. Interviewers care most about the Action, so give it about half your time. Say "I" for what you did and "we" only for shared context. Close with a Result you can measure: hours saved, revenue gained, errors cut, or a clear lesson if the outcome was a setback.</p>
+    <h3>Time it, then trim it</h3>
+    <p>The speaking-time estimate uses 130 words per minute, a comfortable conversational pace. Land between 60 and 120 seconds. Under a minute usually means the Action lacks detail; over two minutes means the Situation is dragging. Use the Practice countdown to read the answer aloud and notice where you stumble.</p>
+    <h3>Build a bank, not one answer</h3>
+    <p>Strong candidates walk in with five to eight stories that flex across questions. Tag each one by competency, such as leadership, conflict resolution or failure and learning, and the filter shows which areas you have not covered yet. Before the interview, export the whole bank as a study sheet and read it through once the night before.</p>
+    <h3>Common mistakes to avoid</h3>
+    <p>Do not memorise word for word; memorise the beats so the story sounds alive. Avoid hiding behind "we" when the interviewer asked what you did. Skip stories with no outcome, and never invent numbers: an honest estimate such as "roughly a third faster" beats a precise figure you cannot defend.</p>
+  </section>
+
+  <section class="wrap faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>What does STAR stand for in an interview answer?</summary><p>STAR stands for Situation, Task, Action and Result. You set the scene, explain your responsibility, describe what you personally did, and finish with the measurable outcome.</p></details>
+    <details><summary>How long should a STAR answer be?</summary><p>Aim for 60 to 120 seconds spoken. At a typical 130 words per minute, that is roughly 130 to 260 words. The builder shows the estimate per section and for the whole answer.</p></details>
+    <details><summary>Is my data sent anywhere?</summary><p>No. Everything you type is stored only in your browser's localStorage on this device. Nothing is uploaded, and clearing site data removes your bank.</p></details>
+    <details><summary>How many STAR stories should I prepare?</summary><p>Most candidates cover the common competencies with five to eight strong stories, then reuse them with a different emphasis. Tagging each one helps you spot gaps.</p></details>
+    <details><summary>Can I print or share my answers?</summary><p>Yes. Export the whole bank as a PDF study sheet grouped by competency, download a single answer as a PNG card, or copy formatted text to paste into your prep notes.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>&copy; Valenx. Free tool; your answers never leave your browser.</p>
+  </div>
+</footer>
+
+<div id="printArea" class="print-area" aria-hidden="true"></div>
+
+<script src="config.js"></script>
+<script src="js/star-core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machine Learning Quiz Online Free | Daily AI Engineer Quiz</title>
+<meta name="description" content="Free machine learning quiz online: 5 new questions every day on RAG, agents, vector databases, LLM evaluation and prompt engineering, with a short explanation after every answer.">
+<meta name="theme-color" content="#14182b">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314182b'/%3E%3Ccircle cx='11' cy='11' r='5' fill='none' stroke='%23f2e8d0' stroke-width='2'/%3E%3Ccircle cx='21' cy='21' r='5' fill='%23ff5a3c'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://aie.valenx.org/daily-ai-engineer-quiz/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aie.valenx.org/daily-ai-engineer-quiz/">
+<meta property="og:title" content="Machine Learning Quiz Online Free | Daily AI Engineer Quiz">
+<meta property="og:description" content="Free machine learning quiz online: 5 new questions every day on RAG, agents, vector databases, LLM evaluation and prompt engineering, with a short explanation after every answer.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('aieq.theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "url": "https://aie.valenx.org/daily-ai-engineer-quiz/",
+  "name": "Daily AI Engineer Quiz",
+  "description": "A free daily machine learning and AI engineering quiz with five multiple-choice questions, explanations, streaks and a shareable result card.",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this machine learning quiz really free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The daily quiz, explanations, streak tracking and stats are free. There is no sign-up, and your progress is stored only in your own browser." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many questions are there each day?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Five multiple-choice questions, each from a different topic area. Everyone who visits on the same calendar date gets the same five questions, so you can compare answers with friends." }
+    },
+    {
+      "@type": "Question",
+      "name": "What topics does the AI engineer quiz cover?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ten areas: ML fundamentals, deep learning, NLP, RAG and retrieval, LLM architecture, agent systems, MLOps and deployment, evaluation and metrics, prompt engineering, and ethics and safety." }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the streak work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Finish the day’s quiz and your streak goes up by one. Skip a calendar day and it resets. Badges appear in your share text at 7 days, 30 days and 100 days." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I retake today’s quiz?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Once you finish, today’s result is locked in your browser so scores and streaks stay honest. A new quiz unlocks at local midnight." }
+    }
+  ]
+}
+</script>
+<script src="/ga4.js" async></script>
+</head>
+<body>
+<a class="skip" href="#quiz">Skip to the quiz</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="mark" href="./" aria-label="Daily AI Engineer Quiz home">
+      <span class="mark-dots" aria-hidden="true"><i></i><i></i></span>
+      <span class="mark-text">AI Engineer Quiz</span>
+    </a>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" id="tab-quiz" aria-controls="panel-quiz" aria-selected="true" data-tab="quiz">Quiz</button>
+      <button role="tab" id="tab-stats" aria-controls="panel-stats" aria-selected="false" tabindex="-1" data-tab="stats">Stats</button>
+    </nav>
+    <button class="theme" id="themeBtn" type="button" aria-label="Switch colour theme"><span aria-hidden="true" id="themeIcon">&#9680;</span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <p class="kicker"><span id="heroDate">Today</span> &middot; 5 questions &middot; about 2 minutes</p>
+    <h1>Machine Learning Quiz Online Free: the Daily AI Engineer Quiz</h1>
+  </section>
+
+  <section id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz" class="sheet">
+    <noscript><p class="noscript">This quiz needs JavaScript to run. Nothing is sent anywhere; everything happens in your browser.</p></noscript>
+
+    <div id="quiz" class="quiz" tabindex="-1">
+      <div class="sheet-head">
+        <div class="meta">
+          <span class="num" id="quizNum">Quiz #1</span>
+          <span class="chip" id="streakChip" title="Current streak"><span id="streakEmoji" aria-hidden="true">&#127793;</span> <span id="streakText">0-day streak</span></span>
+        </div>
+        <div class="progress" role="progressbar" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" aria-label="Quiz progress" id="progress">
+          <div class="progress-steps" id="progressSteps"></div>
+        </div>
+        <p class="qcount" id="qcount" aria-live="polite">Question 1 of 5</p>
+      </div>
+
+      <div id="questionView">
+        <p class="topic" id="qTopic">Topic</p>
+        <h2 class="q" id="qText" tabindex="-1">Loading question</h2>
+        <div class="opts" id="opts" role="group" aria-labelledby="qText"></div>
+        <div class="feedback" id="feedback" aria-live="polite" hidden>
+          <p class="verdict" id="verdict"></p>
+          <p class="lesson" id="lesson"></p>
+        </div>
+        <div class="actions">
+          <button class="btn primary" id="nextBtn" type="button" hidden>Next question</button>
+          <p class="hint" id="keyHint">Tip: press 1-4 or A-D to answer, Enter for next.</p>
+        </div>
+      </div>
+
+      <div id="resultView" hidden>
+        <p class="topic">Today&rsquo;s result</p>
+        <div class="score-row">
+          <div class="score" id="scoreBig" aria-live="polite">0/5</div>
+          <div class="score-meta">
+            <p id="scoreLine" class="score-line"></p>
+            <p id="percentileLine" class="pct"></p>
+          </div>
+        </div>
+        <div class="squares" id="squaresRow" aria-label="Your answers"></div>
+        <ul class="breakdown" id="breakdown"></ul>
+
+        <div class="share">
+          <p class="share-label">Share your card</p>
+          <pre class="share-text" id="shareText" tabindex="0"></pre>
+          <div class="share-btns">
+            <button class="btn primary" id="copyTextBtn" type="button">Copy result text</button>
+            <button class="btn" id="copyImgBtn" type="button">Copy card image</button>
+            <button class="btn" id="dlImgBtn" type="button">Download card (PNG)</button>
+          </div>
+          <p class="status" id="shareStatus" role="status" aria-live="polite"></p>
+          <canvas id="cardCanvas" width="1200" height="630" hidden></canvas>
+        </div>
+
+        <aside class="cta" id="ctaBlock" aria-label="Interview prep">
+          <p class="cta-lead">You just checked your AI engineering fundamentals. Turn that into interview answers.</p>
+          <a class="cta-btn" id="ctaLink" href="#" target="_blank" rel="noopener"></a>
+        </aside>
+
+        <p class="next-in">Next quiz unlocks in <strong id="countdown">--:--:--</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="panel-stats" role="tabpanel" aria-labelledby="tab-stats" class="sheet" hidden>
+    <div class="stats-head">
+      <h2 class="h2">Your topic accuracy</h2>
+      <p class="muted" id="statsSummary"></p>
+    </div>
+    <div class="radar-wrap">
+      <svg id="radar" viewBox="0 0 420 360" role="img" aria-label="Radar chart of your accuracy by topic"></svg>
+    </div>
+    <ul class="heat" id="heat"></ul>
+    <p class="muted small">Stored only in this browser. Clearing site data resets it.</p>
+  </section>
+
+  <article class="copy">
+    <h2>How to use this free machine learning quiz</h2>
+    <p>Each day the quiz serves five multiple-choice questions drawn from a bank of more than 500, one from each of five topic areas. Pick an answer and the correct option turns green at once. A wrong pick turns red and the right one is shown, followed by a short explanation so every question doubles as a mini-lesson.</p>
+    <p>The questions lean toward the work AI engineers do now: retrieval-augmented generation, vector databases, agent design, evaluating language models, prompt engineering and safe deployment, alongside the classic fundamentals such as bias and variance, regularisation and metrics. That makes it useful whether you are brushing up for an interview or keeping your own knowledge current.</p>
+    <h3>Getting the most from five minutes a day</h3>
+    <ul>
+      <li><strong>Answer before you reveal.</strong> Commit to a choice, then read the explanation, even when you got it right. The reasoning is the point.</li>
+      <li><strong>Watch the Stats tab.</strong> After a few days the radar chart shows which topics you miss most. Spend your study time there.</li>
+      <li><strong>Keep the streak honest.</strong> Everyone gets the same questions on a given date and results lock once you finish, so scores are comparable.</li>
+      <li><strong>Share and compare.</strong> The result card copies as plain text with coloured squares, or as an image, ready for a post or a group chat.</li>
+    </ul>
+    <h3>Why a daily habit beats cramming</h3>
+    <p>Short, spaced practice helps ideas stick far better than one long session. Five questions is small enough to finish over coffee, yet across a month you will have met well over a hundred concepts, from chunking strategies in retrieval to how reward models can be gamed. When a topic keeps turning red, that is your cue to study it properly.</p>
+    <p>Your progress lives in your browser&rsquo;s local storage. There is no account and nothing is uploaded.</p>
+  </article>
+
+  <section class="faq" aria-labelledby="faqH">
+    <h2 id="faqH">Frequently asked questions</h2>
+    <details><summary>Is this machine learning quiz really free?</summary><p>Yes. The daily quiz, explanations, streak tracking and stats are free. There is no sign-up, and your progress is stored only in your own browser.</p></details>
+    <details><summary>How many questions are there each day?</summary><p>Five multiple-choice questions, each from a different topic area. Everyone who visits on the same calendar date gets the same five questions, so you can compare answers with friends.</p></details>
+    <details><summary>What topics does the AI engineer quiz cover?</summary><p>Ten areas: ML fundamentals, deep learning, NLP, RAG and retrieval, LLM architecture, agent systems, MLOps and deployment, evaluation and metrics, prompt engineering, and ethics and safety.</p></details>
+    <details><summary>How does the streak work?</summary><p>Finish the day&rsquo;s quiz and your streak goes up by one. Skip a calendar day and it resets. Badges appear in your share text at 7 days, 30 days and 100 days.</p></details>
+    <details><summary>Can I retake today&rsquo;s quiz?</summary><p>No. Once you finish, today&rsquo;s result is locked in your browser so scores and streaks stay honest. A new quiz unlocks at local midnight.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Daily AI Engineer Quiz &middot; a free tool from <span id="brandName">AI Engineer Interview</span>. Questions are original study aids, not exam guarantees. Answers and explanations are written for practice and may be simplified or approximate.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="data/questions.js"></script>
+<script src="js/quiz-core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
