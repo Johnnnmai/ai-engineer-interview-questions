@@ -1,6 +1,6 @@
 # 100 AI Engineer Interview Questions (2026) with Full Model Answers
 
-> 📥 **Free by email, no checkout:** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://valenx.org/bonus?m=aie-cheatsheet&utm_source=github&utm_medium=readme&utm_campaign=vxbox1126&utm_content=ai-engineer-interview-questions). Instant download, one confirm email, unsubscribe anytime.
+> 📥 **Free ($0):** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=ai-engineer-interview-questions). Leave the price at $0 and enter your email; the PDF is ready right away. You may get a few follow-up emails and can unsubscribe any time.
 
 **Free:** [Check your interview answer](https://aie.valenx.org/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=ai-engineer-interview-questions)  |  **Weekly drill packs:** [Valenx Pass](https://valenx.org/go/pass-y?utm_source=github&utm_campaign=ai-engineer-interview-questions&utm_content=readme), $79/yr, a new drill pack every Monday, cancel anytime.
 
@@ -12,18 +12,18 @@ _Last updated: November 1, 2026_ · Every question answered · Graded **Entry / 
 
 🆓 **Self-check** — [Paste your answer and get a score in 30 seconds](https://aie.valenx.org/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=line26_20261101&utm_content=ai-engineer-interview-questions)
 
-🆓 **Top 30 questions** — [Free 13-page guide with model answers (PDF)](https://valenx.org/get/aie-top-30-questions?utm_source=github&utm_medium=readme&utm_campaign=line26_20261101&utm_content=ai-engineer-interview-questions)
+🆓 **Top 30 questions** — [Free 13-page guide with model answers (PDF)](https://sirjohnnymai.gumroad.com/l/aie-top-30-questions?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=ai-engineer-interview-questions)
 
-📘 **Full interview kit** — [The complete AI Engineer Interview bundle](https://valenx.org/kit?utm_source=github&utm_medium=readme&utm_campaign=line26_20261101&utm_content=ai-engineer-interview-questions).
+📘 **Full interview kit** — [The complete AI Engineer Interview bundle](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-kit-2026?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=ai-engineer-interview-questions).
 
 ### AI Engineer Interview Playbook
 
 A structured interview practice pack with prompts and scoring notes for AI engineer rounds. Price is $19.99.
 
-**[Get the AI Engineer Interview Playbook, $19.99](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-playbook?utm_source=aie.valenx.org&utm_medium=seo&utm_campaign=readme_legacy)**
+**[Get the AI Engineer Interview Playbook, $19.99](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-playbook?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=ai-engineer-interview-questions)**
 
 
-**Free ($0):** [AI Engineer Interview Cheat Sheet, 12 questions (PDF)](https://valenx.org/go/free-aie?utm_source=github&utm_medium=readme&utm_campaign=leadmagnet_202611&utm_content=ai-engineer-interview-questions) or the [Top 30 AI Engineer Interview Questions guide (13-page PDF)](https://valenx.org/go/free-aie30?utm_source=github&utm_medium=readme&utm_campaign=leadmagnet_202611&utm_content=ai-engineer-interview-questions). Type $0 at checkout; the PDF arrives by email.
+**Free ($0):** [AI Engineer Interview Cheat Sheet, 12 questions (PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=ai-engineer-interview-questions) or the [Top 30 AI Engineer Interview Questions guide (13-page PDF)](https://sirjohnnymai.gumroad.com/l/aie-top-30-questions?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=ai-engineer-interview-questions). Type $0 at checkout; the PDF arrives by email.
 
 ## New question pages (Nov 2026)
 
@@ -312,7 +312,7 @@ If you can draw the flowchart, build a workflow (deterministic steps with model 
 
 ---
 
-**[Get the full playbook: frameworks, system-design walkthroughs, 8-week plan ($19.99)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-playbook?utm_source=aie.valenx.org&utm_medium=seo&utm_campaign=readme_legacy)**
+**[Get the full playbook: frameworks, system-design walkthroughs, 8-week plan ($19.99)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-playbook?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=ai-engineer-interview-questions)**
 
 ---
 
@@ -664,6 +664,6 @@ Graders return 0 or 1 (exact match, schema valid, judge pass). Report per-case d
 
 ---
 
-**[The 0 to 1 AI Engineer Interview Playbook ($19.99, instant PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-playbook?utm_source=aie.valenx.org&utm_medium=seo&utm_campaign=readme_legacy)** · [Paperback/Kindle](https://valenx.org/books/aie?utm_source=github&utm_medium=readme&utm_content=ai-engineer-interview-questions_L643)
+**[The 0 to 1 AI Engineer Interview Playbook ($19.99, instant PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-playbook?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=ai-engineer-interview-questions)** · [Paperback/Kindle](https://valenx.org/books/aie?utm_source=github&utm_medium=readme&utm_content=ai-engineer-interview-questions_L643)
 
 © 2026 Valenx Press · Last updated November 1, 2026 · Questions reflect common public interview patterns; no company affiliation. Corrections welcome via issues.
